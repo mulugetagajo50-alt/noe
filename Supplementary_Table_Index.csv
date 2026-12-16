@@ -1,0 +1,29 @@
+File(s) in outputs/,Manuscript location,Content
+Table1_partitions.csv,Table 1,Data partitions
+Table2_univariate_with_df.csv,Table 2,"Univariate associations with df (R1-12, R2 minor 2)"
+Table3a_VIF_dummy_coded.csv / Table3b_GVIF_by_predictor.csv,Supplement,Collinearity on one-hot design (R2 minor 3)
+Table_sample_size_Riley2020.csv,Supplement,"Sample size (R1-7, R2 minor 4)"
+Table_hyperparameter_search_spaces.csv / Table_final_model_configurations.csv / Table_bayesian_search_history.csv,Supplement,"Search spaces, final configurations (R1-11, Editor 7)"
+Table4_strategy_selection_CV_on_development_only.csv,Table 4,Class-imbalance strategy (R1-9)
+Table5_temporal_discrimination_and_threshold_metrics.csv,Table 5,"Temporal discrimination, thresholds, counts"
+Table6_temporal_calibration_all_recalibration_methods.csv,Table 6,"Temporal calibration incl. CITL, O:E, recalibration variants"
+Table7_external_discrimination_and_threshold_metrics.csv,Table 7,External discrimination
+Table8_external_calibration_all_recalibration_methods.csv,Table 8,External calibration
+Table9_confusion_matrices_actual_counts.csv,Tables 5 and 7,Actual confusion-matrix counts
+Table10_DeLong_comparisons_Holm_both_cohorts.csv,Table 10,DeLong with Holm adjustment
+Table11_feature_ablation_same_models_and_cohorts.csv,Table 11,Ablation with CIs and Holm-adjusted p
+Table12_nested_CV_true_nested_tuning_inside_each_fold.csv,Table 12,Nested CV
+Table13_subgroup_performance_heldout_and_development_OOF.csv,Table 13,Subgroups on held-out and OOF data (includes external rows)
+Table_sensitivity_analyses_temporal.csv / Table_sensitivity_analyses_external.csv / Table_prediction_time_scenarios_*.csv,Table 14,Scenario and sensitivity analyses
+Table_by_year.csv / Table_by_year_and_facility.csv / Table_by_year_month.csv / Table_by_facility.csv / Table_by_period.csv,Tables 15 and 16,"Mortality, Unknown weight, completeness by year, facility, month"
+Table_birthweight_by_outcome_by_cohort.csv / Table_unknownBW_by_plurality_by_cohort.csv / Table_determinants_of_unknown_birthweight.csv / Table_birthweight_missing_vs_other_newborn_care_fields.csv,Supplement,Birth-weight documentation analyses (Editor 2)
+Table_plurality_crude.csv / Table_adjusted_odds_ratios_plurality_and_other_predictors.csv / Table_placenta_*.csv,Supplement,"Plurality and placenta (R1-5, R2-6)"
+Table_month_of_birth_*.csv / Table_mortality_by_calendar_month.csv,Supplement,Month of birth (R1-6)
+Table_facility_heterogeneity_Q_I2.csv / Table_leave_one_facility_out_AUROC.csv,Supplement,Facility heterogeneity (R1-4)
+Table_permutation_*.csv / Table_SHAP_*.csv / Table_TabNet_attention_variable_level.csv / Table_explainability_*.csv,"Figures 4-6, 8",Explainability (R1-8)
+Table_DCA_*.csv,Figure 7,Decision curve analysis (R2-8)
+Table_pregnancy_ID_diagnostics.csv / Table_missingness_patterns_pregnancyID_and_age.csv,Supplement,Clustering and missingness (R2 minor 6)
+Table_leakage_audit_data_used_at_each_step.csv / Table_predictor_timing (printed),Table 3 / Supplement,Leakage audit and timing
+Table_comment_to_output_map.csv,Supplement,Where each reviewer comment is answered
+Table_birth_outcome_label_by_year.csv / _by_year_and_facility.csv / _by_month.csv,Table 17; Supplementary Figure 2,"Register outcome labels (Died / Still Birth) over time; justification of the combined outcome (Editor 1, R1-1, R1-10, R2-1)"
+(input) 2end_8073_preterm_Hospital_perinatal_mortality.csv,Data note,"Final analysis file: 23 columns incl. Still_birth_type, tab-separated; rename 'model_final_...' to this name before running; rows verified aligned with the three-level outcome file"

@@ -1,0 +1,30 @@
+{
+  "title": "Analysis code: machine and deep learning for perinatal death among Ethiopian preterm births: temporal and external validation and undocumented birth weight",
+  "upload_type": "software",
+  "description": "Code for temporal and external validation of machine and deep learning models for perinatal death among preterm births in Addis Ababa, with analyses of birth-weight documentation, calibration and subgroup performance.",
+  "creators": [
+    {
+      "name": "Gajaa, Mulugeta",
+      "affiliation": "Addis Ababa Science and Technology University, Ethiopia"
+    },
+    {
+      "name": "Mengiste, Shegaw Anagaw",
+      "affiliation": "University of South-Eastern Norway"
+    },
+    {
+      "name": "Kekeba, Kula",
+      "affiliation": "Addis Ababa Science and Technology University, Ethiopia"
+    },
+    {
+      "name": "Noll, Josef",
+      "affiliation": "University of Oslo, Norway"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "perinatal mortality",
+    "preterm birth",
+    "prediction model",
+    "TRIPOD+AI"
+  ]
+}
